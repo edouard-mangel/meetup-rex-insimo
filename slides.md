@@ -46,7 +46,7 @@ C'est un frein aux évolutions souhaitées :
   - gérer plusieurs simulateurs 
   - améliorer l'expérience utilisateur.
 
-**Le hub doit être fonctionnel pour le salon de la santé et de l'innovation le 11 juin 2025.**
+Le hub doit être fonctionnel pour le salon de la santé et de l'innovation **le 11 juin 2025, soit dans 8 semaines.**
 </v-clicks>
 
 
@@ -65,7 +65,6 @@ Pour afficher des parcours de formation des nouveaux simulateurs.
 
 Intégration de plusieurs simulateurs pour une expérience d'apprentissage enrichie
 
-
 ## **Demandes explicites** 
 
 L'application doit être facile à maintenir et à faire évoluer, pour ne pas se retrouver à nouveau avec un projet difficile à faire évoluer.
@@ -74,33 +73,43 @@ Présence de tests automatisés obligatoires, pour garantir la fiabilité sur le
 </v-clicks>
 
 --- 
+layout: section
+--- 
 
 # Contractualisation de la prestation
 Aligner le contrat sur le déroulé de la prestation
 
-## Forfait ou régie ? 
+---
+
+# Forfait ou régie ? 
+Scope fixe ou best effort ? 
 <v-clicks>
 
-Même si le client aimerait un forfait, le périmètre n'est pas assez clair pour cela.
+Même si le client aimerait un forfait, le périmètre n'est pas assez clair pour que j'aie envie de m'y risquer.
 Trop d'inconnues subsistent, d'un point de vue fonctionnel, comme le souhait d'avoir des comptes utilisateur ou non. 
-Mais également techniquement, notamment sur l'interface avec les simulateurs Unity.
+Techniquement aussi, notamment sur l'interface avec les simulateurs Unity.
 </v-clicks>
 
 <v-click>
 
-### Type de contrat
+## Comment aligner les intérêts avec le client ?
 </v-click>
 
 <v-clicks>
-Aligné sur une démarche agile, avec un contrat en régie, mais un budget maximum fixé à l'avance.
-
+Contrat type régie, aligné sur une démarche agile, avec un contrat qui fixe les itérations à une semaine. 
+- Les objectifs sont fixés pour la semaine, avec des must-have et des nice-to-have.
+- Aucun engagement contractuel de résultat.
+- On part sur 2ETP, on augmente si nécessaire. 
 </v-clicks>
 <v-click>
 
 ### Budget
 </v-click>
+<v-clicks>
+- Facturation à la demi-heure, on ne paie que le temps passé. 
+- Si 10 jours/homme ont été dépensés, on doit prévenir le client avant d'en faire plus. 
 
-
+</v-clicks>
 
 
 ---
@@ -150,7 +159,7 @@ title: '📆 Phase 1 : itérations 1 et 2'
 ---
 
 # 📆 Réalisation du projet 
-Par La Crafterie Tech
+Collectif de free-lance "Mob first"
 
 ## Phase 1 : itérations 1 et 2 
 
@@ -160,7 +169,7 @@ Collectif free-lance à 100%.
 ### Méthodologie 
 <v-clicks>
 
-- Intégration des maquettes "from scratch"
+- Intégration des maquettes "from scratch", 
 - TDD 100%,
 - Mob Programming pour toutes les tâches de développement. 
 
