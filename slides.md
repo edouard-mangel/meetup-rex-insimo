@@ -73,11 +73,40 @@ Présence de tests automatisés obligatoires, pour garantir la fiabilité sur le
 </v-clicks>
 
 --- 
-layout: section
+layout: default
 --- 
 
-# Contractualisation de la prestation
-Aligner le contrat sur le déroulé de la prestation
+# Déroulement de la prestation
+Organisation du projet
+
+## Comment collaborer efficacement avec le client ?
+
+<v-clicks>
+
+Comment récupérer les besoins ?
+
+Quels outils utiliser ? 
+
+Comment obtenir du feedback rapidement et en permanence ?
+
+</v-clicks>
+
+<v-click>
+
+## Aligner le contrat sur le déroulé de la prestation
+
+</v-click>
+
+<v-clicks>
+
+Comment aligner les intérêts avec le client ?
+
+Forfait ou régie ?
+
+Scope fixe ou best effort ?
+
+</v-clicks>
+
 
 ---
 
@@ -86,7 +115,9 @@ Scope fixe ou best effort ?
 <v-clicks>
 
 Même si le client aimerait un forfait, le périmètre n'est pas assez clair pour que j'aie envie de m'y risquer.
+
 Trop d'inconnues subsistent, d'un point de vue fonctionnel, comme le souhait d'avoir des comptes utilisateur ou non. 
+
 Techniquement aussi, notamment sur l'interface avec les simulateurs Unity.
 </v-clicks>
 
@@ -95,19 +126,41 @@ Techniquement aussi, notamment sur l'interface avec les simulateurs Unity.
 ## Comment aligner les intérêts avec le client ?
 </v-click>
 
-<v-clicks>
+<v-click>
+
 Contrat type régie, aligné sur une démarche agile, avec un contrat qui fixe les itérations à une semaine. 
+</v-click>
+<v-clicks>
+
 - Les objectifs sont fixés pour la semaine, avec des must-have et des nice-to-have.
 - Aucun engagement contractuel de résultat.
 - On part sur 2ETP, on augmente si nécessaire. 
 </v-clicks>
-<v-click>
 
-### Budget
-</v-click>
+--- 
+
+
+# Budget
+Comment gérer le budget dans un contexte incertain ?
+
+## Qu'est-ce qu'on vend concrètement ? 
 <v-clicks>
+
 - Facturation à la demi-heure, on ne paie que le temps passé. 
 - Si 10 jours/homme ont été dépensés, on doit prévenir le client avant d'en faire plus. 
+</v-clicks>
+
+<v-click>
+
+## Comment rassurer le client sur le fait qu'il aura ce qu'il attend ?
+</v-click>
+<v-clicks>
+
+- On fait des rétros chaque semaine, montrer l'avancement et recueillir du feedback.
+- On fixe des objectifs hebdomadaires, avec des must-have et des nice-to-have.
+- On communique en permanence sur l'avancement et des éventuels problèmes.
+- On déploie en continu, pour avoir un produit utilisable à tout moment.
+- Si le client n'est pas satisfait, il peut arrêter la prestation à la fin de chaque itération, avec un préavis d'une semaine.
 
 </v-clicks>
 
