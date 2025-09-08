@@ -27,7 +27,6 @@ defaults:
 
 
 ---
-transition: slide-down
 class: sc_bg
 ---
 
@@ -35,23 +34,114 @@ class: sc_bg
 Hub pour les simulateurs de InSimo
 
 ## Contexte
-Le hub actuel n'est plus maintenable et nécessite une refonte pour intégrer plusieurs simulateurs et améliorer l'expérience utilisateur.
+InSimo fait des jeux vidéo pour chirurgiens, pour les aider à se former. 
 
-**Le hub doit être fonctionnel pour le salon de la santé et de l'innovation le 11 juin 2025.**
-<v-click>
+Les simulateurs possèdent des parcours de formation intégrés, mais InSimo souhaite un hub pour gérer plusieurs simulateurs et améliorer l'expérience utilisateur.
 
-## Objectifs fonctionnels et techniques 
+Le hub actuel a été démarré en 2020, en vue2, mais il n'est plus maintenable, la migration vers vue3 semble compliquée.
 
-</v-click>
 <v-clicks>
 
-- **Application front-end** - Pour afficher des parcours de formation des nouveaux simulateurs
-- **Plusieurs simulateurs** - Intégration de plusieurs simulateurs pour une expérience d'apprentissage enrichie
-- **Maintenabilité du code** - L'application doit être facile à maintenir et à faire évoluer
-- **Présence de tests automatisés** - Pour garantir la fiabilité
+C'est un frein aux évolutions souhaitées : 
+  - gérer plusieurs simulateurs 
+  - améliorer l'expérience utilisateur.
+
+**Le hub doit être fonctionnel pour le salon de la santé et de l'innovation le 11 juin 2025.**
+</v-clicks>
+
+
+--- 
+
+# Objectifs fonctionnels et techniques 
+Le but de la mission
+
+<v-clicks>
+
+## **Application front-end** 
+
+Pour afficher des parcours de formation des nouveaux simulateurs. 
+
+## **Plusieurs simulateurs** 
+
+Intégration de plusieurs simulateurs pour une expérience d'apprentissage enrichie
+
+
+## **Demandes explicites** 
+
+L'application doit être facile à maintenir et à faire évoluer, pour ne pas se retrouver à nouveau avec un projet difficile à faire évoluer.
+Présence de tests automatisés obligatoires, pour garantir la fiabilité sur le long terme. 
 
 </v-clicks>
 
+--- 
+
+# Contractualisation de la prestation
+Aligner le contrat sur le déroulé de la prestation
+
+## Forfait ou régie ? 
+<v-clicks>
+
+Même si le client aimerait un forfait, le périmètre n'est pas assez clair pour cela.
+Trop d'inconnues subsistent, d'un point de vue fonctionnel, comme le souhait d'avoir des comptes utilisateur ou non. 
+Mais également techniquement, notamment sur l'interface avec les simulateurs Unity.
+</v-clicks>
+
+<v-click>
+
+### Type de contrat
+</v-click>
+
+<v-clicks>
+Aligné sur une démarche agile, avec un contrat en régie, mais un budget maximum fixé à l'avance.
+
+</v-clicks>
+<v-click>
+
+### Budget
+</v-click>
+
+
+
+
+---
+layout: image
+title: '🖼️ Maquettes fournies par InSimo: 1'
+image: ./spec1.png
+--- 
+
+<!-- 
+Slide 1 : Image par défaut d'un parcours de formation avec un simulateur
+-->
+
+---
+layout: image
+title: '🖼️ Maquettes fournies par InSimo: 2'
+image: ./spec2.png
+--- 
+
+<!-- 
+Slide 2 : Image par défaut d'un parcours de formation avec un 2e simulateur
+-->
+
+---
+title: '🖼️ Maquettes fournies par InSimo: 3'
+layout: image
+image: ./spec3.png
+--- 
+
+<!-- 
+Slide 3 : Maquette de la page descriptif d'un exercice 
+-->
+
+---
+title: '🖼️ Maquettes fournies par InSimo: 4'
+layout: image
+image: ./spec-results.png
+--- 
+
+<!-- 
+Slide 3 : Maquette de la page des résultats de l'exécution d'un exercice 
+-->
 
 ---
 class: ro_bg
@@ -65,7 +155,7 @@ Par La Crafterie Tech
 ## Phase 1 : itérations 1 et 2 
 
 ### Equipe 
-Collectif Ytreza 100%
+Collectif free-lance à 100%.
 
 ### Méthodologie 
 <v-clicks>
@@ -89,7 +179,7 @@ Par La Crafterie Tech
 
 ### Equipe 
 
-Edouard MANGEL, Thomas Stocker, Marc Bouvier et certains membres du collectif Ytreza à temps partiel 
+Edouard MANGEL, Thomas Stocker, Marc Bouvier et certains membres du collectif free-lance à temps partiel 
 
 <v-click>
 
