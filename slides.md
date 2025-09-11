@@ -3,13 +3,13 @@
 theme: default
 addons: []
 # title of your slide, will inferred from the first header if not specified
-title: "Insimo-retro"
+title: "Meetup-Retro-Insimo"
 # titleTemplate for the webpage, `%s` will be replaced by the slides deck's title
-titleTemplate: "%s - 27/06/2025"
+titleTemplate: "%s - 11/09/2025"
 author: Edouard MANGEL
 # keywords field for exported PDF, comma-delimited
 keywords: "slidev, slides, presentation, vue, vuejs, insimo-retro, insimo, retro"
-exportFilename: "Insimo-retro.pdf"
+exportFilename: "Meetup-Retro-Insimo.pdf"
 colorSchema: "dark"
 layout: cover
 class: sc_bg
@@ -51,6 +51,8 @@ Le hub doit être fonctionnel pour le salon de la santé et de l'innovation **le
 
 
 --- 
+class: sc_bg
+---
 
 # Objectifs fonctionnels et techniques 
 Le but de la mission
@@ -74,6 +76,7 @@ Présence de tests automatisés obligatoires, pour garantir la fiabilité sur le
 
 --- 
 layout: default
+class: sc_bg
 --- 
 
 # Déroulement de la prestation
@@ -109,6 +112,8 @@ Scope fixe ou best effort ?
 
 
 ---
+class: sc_bg
+---
 
 # Forfait ou régie ? 
 Scope fixe ou best effort ? 
@@ -138,7 +143,8 @@ Contrat type régie, aligné sur une démarche agile, avec un contrat qui fixe l
 </v-clicks>
 
 --- 
-
+class: sc_bg
+---
 
 # Budget
 Comment gérer le budget dans un contexte incertain ?
@@ -150,16 +156,20 @@ Comment gérer le budget dans un contexte incertain ?
 - Si 10 jours/homme ont été dépensés, on doit prévenir le client avant d'en faire plus. 
 </v-clicks>
 
-<v-click>
+--- 
+layout: image-left
+image: ./project_paradox.png
+backgroundSize: contain
+---
 
-## Comment rassurer le client sur le fait qu'il aura ce qu'il attend ?
-</v-click>
+# Comment rassurer le client sur le fait qu'il aura ce qu'il attend ?
+
 <v-clicks>
 
 - On fait des rétros chaque semaine, montrer l'avancement et recueillir du feedback.
 - On fixe des objectifs hebdomadaires, avec des must-have et des nice-to-have.
 - On communique en permanence sur l'avancement et des éventuels problèmes.
-- On déploie en continu, pour avoir un produit utilisable à tout moment.
+- On déploie en continu, pour garantir un produit utilisable à tout moment.
 - Si le client n'est pas satisfait, il peut arrêter la prestation à la fin de chaque itération, avec un préavis d'une semaine.
 
 </v-clicks>
@@ -243,10 +253,53 @@ Par La Crafterie Tech
 
 Edouard MANGEL, Thomas Stocker, Marc Bouvier et certains membres du collectif free-lance à temps partiel 
 
+
+---
+class: ro_bg
+---
+
+# Changement d'équipe en cours de projet
+Le point de vue de Marc, qui rejoint en cours de route.
+
+## POV Marc
+
+<v-clicks>
+
+Ma compréhension de l'enjeu : produire et transmettre des pratiques en même temps.
+Je n'ai pas été dans les réunions avec le client.
+Je codais avec un dev chez InSimo et avec les devs du collectif.
+</v-clicks>
+
 <v-click>
 
-### Méthodologie 
+## Onboarding
+
 </v-click>
+
+<v-clicks>
+
+- je suis arrivé en itération 3
+- full remote / présentiel avec Edouard et Thomas
+- J'ai du mal à savoir ce qu'il faut faire
+- Ca change tout le temps
+- Pourquoi on réinvente la roue ?
+- Des abstractions compliquées
+- Dur de savoir quelles pratiques sont transmises au dev client
+
+</v-clicks>
+<v-clicks>
+
+	- Est-ce que mon craft est le même que Edouard ou autre ?
+	- Où mettre le curseur du good enough ?
+</v-clicks>
+
+
+
+---
+class: ro_bg
+---
+
+# Méthodologie 
 
 <v-clicks>
 
@@ -262,6 +315,7 @@ class: ro_bg
 ---
 
 # 🛠️ Principales réalisations 
+Ce qui a été livré 
 
 <v-click>
 
@@ -355,7 +409,6 @@ Bilan de la prestation
 
 - Scope flou en termes de répartition des rôles et responsabilités.
 - Difficulté à estimer les tâches en raison de la complexité du projet.
-- Un contrat d'interface clair avec le simulateur Unity aurait permis de gérer les interactions entre l'application front-end et les simulateurs de manière plus sereine
 
 </v-clicks>
 
@@ -365,29 +418,117 @@ layout: default
 class: dis_bg
 ---
 
-# Perspectives d'évolution
-
-
-## Prochaines étapes
-<br>
+# Rétrospective des pratiques
+ 
+## Injection de dépendances & architecture hexagonale
 <v-clicks>
 
-- Gestion des profils utilisateurs pour avoir un parcours de suivi personnalisé
-- Développement de pages d'administration pour le suivi d'exécution des exercices 
-- Intégration de nouveaux simulateurs, ou extension à Display
-- Système de gamification pour rendre l'expérience plus engageante 
-  - Badges pour récompenser les utilisateurs
-  - Système de points pour chaque exercice réalisé
-  - Défis à relever pour débloquer des fonctionnalités ou des contenus supplémentaires
-  - Partage sur les réseaux sociaux pour augmenter la visibilité
+- InMemory pour l'infra : pas besoin de base de données
+- Permet de retarder des choix et montrer rapidement de la valeur 👍
+- Permet de commencer avec un modèle de données imparfait et d'itérer pour l'affiner 👍
+- Fin de contrat : toujours pas de DB
 
-- Leaderboard pour encourager la compétition entre les utilisateurs
 </v-clicks>
+<v-click>
+
+## CI/CD & Trunk-based development
+</v-click>
+<v-clicks>
+
+- Pipeline GitHub Actions pour tests et déploiement automatique
+- Jamais de conflits de merge ! 
+- Permet de livrer rapidement et fréquemment 👍
+- Permet de détecter rapidement les régressions 👍
+- Permet au client de voir l'avancement en temps réel 👍
+</v-clicks>
+
+---
+class: dis_bg
+---
+
+# Rétrospective des pratiques : Mob Programming
+
+## Avantages 
+<v-clicks>
+
+- Très efficace pour les tâches complexes, architecturales ou critiques
+- Permet de partager les connaissances rapidement
+- Efficace pour déterminer et maintenir un standard pour l'équipe
+- Permet de prendre des décisions techniques rapidement
+
+</v-clicks>
+<v-click>
+
+## Inconvénients
+</v-click>
+
+<v-clicks>
+
+- Fatigant sur la durée, nécessite des pauses régulières
+- Pas adapté pour les tâches simples ou exploratoires
+- ⚠️ Il faut éviter que l'équipe change trop souvent
+
+</v-clicks>
+
+---
+class: dis_bg
+---
+
+# Rétrospective des pratiques Craft 
+Récapitulatif 
+
+## Les limites 
+
+<v-clicks>
+
+- Trouver le bon curseur, compromise entre délivrer et maintenir une qualité acceptable
+- Dépend du scope (UI, comportement, ...)
+- Dogmatique vs Pragmatique
+	- "On fait du Mob tout le temps"
+	- On en fait pas quand on considère que 
+</v-clicks>
+
+
+<v-click>
+
+## Un exemple de pragmatisme : connexion Websocket à Unity
+
+</v-click>
+<v-clicks>
+
+
+- Contrat pas clair
+- Exploratoire
+- Perdu du temps à essayer de TDD
+- Au final : rien ne vaut le debug quand on connait peu une technologie
+
+</v-clicks>
+
+---
+class: dis_bg
+---
+
+# Rétrospective du partenariat 
+Récapitulatif 
+
+
+## Contractualisation de la dette technique
+On peut s'autoriser des dettes techniques si on en est conscient par exemple : 
+
+<v-clicks>
+
+  - Forker 2 versions différentes pour 2 simulateurs du Salon
+  - Donc Duplication
+  - S'engager à merge après la deadline
+</v-clicks>
+
+
 
 ---
 layout: end
 class: sc_bg
 zoom: 2
+title: The end
 ---
 
-# Merci pour cette collaboration !
+# Merci pour votre attention !
