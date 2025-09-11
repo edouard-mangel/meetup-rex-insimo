@@ -262,13 +262,8 @@ class: ro_bg
 Le point de vue de Marc, qui rejoint en cours de route.
 
 ## POV Marc
-
-<v-clicks>
-
 Ma compréhension de l'enjeu : produire et transmettre des pratiques en même temps.
 Je n'ai pas été dans les réunions avec le client.
-Je codais avec un dev chez InSimo et avec les devs du collectif.
-</v-clicks>
 
 <v-click>
 
@@ -279,16 +274,11 @@ Je codais avec un dev chez InSimo et avec les devs du collectif.
 <v-clicks>
 
 - je suis arrivé en itération 3
-- full remote / présentiel avec Edouard et Thomas
 - J'ai du mal à savoir ce qu'il faut faire
 - Ca change tout le temps
 - Pourquoi on réinvente la roue ?
 - Des abstractions compliquées
 - Dur de savoir quelles pratiques sont transmises au dev client
-
-</v-clicks>
-<v-clicks>
-
 	- Est-ce que mon craft est le même que Edouard ou autre ?
 	- Où mettre le curseur du good enough ?
 </v-clicks>
@@ -303,9 +293,9 @@ class: ro_bg
 
 <v-clicks>
 
-- Utilisation de bibliothèque de composants Vue.js pour accélérer le développement,
-- TDD 100%, 
-- Pair/Mob Programming pour les tâches complexes,
+- Utilisation de bibliothèque de composants Vue.js pour accélérer le développement
+- TDD en majorité, mais plus systématique 
+- Pair/Mob Programming réservé aux tâches complexes
 - Travail en solo pour les tâches simples ou exploratoires
 </v-clicks>
 
