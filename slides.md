@@ -365,23 +365,6 @@ layout: default
 class: dis_bg
 ---
 
-# 📊 Résultats mesurables 
-
-<br> 
-
-## Budget 
-
-<v-click>
-
-### Seulement 69% du budget initialement prévu 
-</v-click>
-
-
----
-layout: default
-class: dis_bg
----
-
 # Apprentissages & recommandations 
 Bilan de la prestation
 
