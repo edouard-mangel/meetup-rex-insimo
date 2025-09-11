@@ -371,7 +371,11 @@ class: dis_bg
 
 ## Budget 
 
-### 69% du budget initialement prévu
+<v-click>
+
+### Seulement 69% du budget initialement prévu 
+</v-click>
+
 
 ---
 layout: default
@@ -384,7 +388,7 @@ Bilan de la prestation
 ## Ce qui a bien fonctionné
 <v-clicks>
 
-- Respect des délais
+- Respect des délais et coût inférieur au budget prévu
 - Application front-end fonctionnelle et maintenable
 - Tests automatisés couvrant les principales fonctionnalités
 - Collaboration efficace avec l'équipe InSimo
@@ -397,8 +401,8 @@ Bilan de la prestation
 </v-click>
 <v-clicks>
 
-- Scope flou en termes de répartition des rôles et responsabilités.
-- Difficulté à estimer les tâches en raison de la complexité du projet.
+- Scope flou en termes de répartition des rôles et responsabilités
+- Difficulté à estimer certaines tâches 
 
 </v-clicks>
 
