@@ -158,6 +158,7 @@ Comment gérer le budget dans un contexte incertain ?
 
 --- 
 layout: image-left
+class: sc_bg
 image: ./project_paradox.png
 backgroundSize: contain
 ---
@@ -173,6 +174,13 @@ backgroundSize: contain
 - Si le client n'est pas satisfait, il peut arrêter la prestation à la fin de chaque itération, avec un préavis d'une semaine.
 
 </v-clicks>
+
+---
+class: sc_bg
+layout: section
+---
+
+# 🖼️ Maquettes fournies par InSimo
 
 
 ---
@@ -267,7 +275,7 @@ Je n'ai pas été dans les réunions avec le client.
 
 <v-click>
 
-## Onboarding
+### Onboarding
 
 </v-click>
 
@@ -289,8 +297,8 @@ Je n'ai pas été dans les réunions avec le client.
 class: ro_bg
 ---
 
-# Méthodologie 
-
+# Méthodologie adaptée
+A la fois aux besoins du client et à l'équipe dans sa nouvelle forme
 <v-clicks>
 
 - Utilisation de bibliothèque de composants Vue.js pour accélérer le développement
@@ -298,6 +306,15 @@ class: ro_bg
 - Pair/Mob Programming réservé aux tâches complexes
 - Travail en solo pour les tâches simples ou exploratoires
 </v-clicks>
+
+---
+layout: image
+class: ro_bg
+image: ./project_XP.png
+---
+
+# Méthodologie XP
+
 
 
 ---
@@ -444,6 +461,7 @@ class: dis_bg
 - Fatigant sur la durée, nécessite des pauses régulières
 - Pas adapté pour les tâches simples ou exploratoires
 - ⚠️ Il faut éviter que l'équipe change trop souvent
+- Comme on se projette dans du temps court, on n'a pas besoin que l'équipe sache tout faire à tout moment. Il vaut mieux avoir quelques spécialisations plutôt que des rotations pénibles
 
 </v-clicks>
 
@@ -458,11 +476,11 @@ Récapitulatif
 
 <v-clicks>
 
-- Trouver le bon curseur, compromise entre délivrer et maintenir une qualité acceptable
+- Trouver le bon curseur, compromis entre délivrer et maintenir une qualité acceptable
 - Dépend du scope (UI, comportement, ...)
 - Dogmatique vs Pragmatique
 	- "On fait du Mob tout le temps"
-	- On en fait pas quand on considère que 
+	- On en fait pas quand on considère que c'est pas optimal
 </v-clicks>
 
 
@@ -502,7 +520,7 @@ On peut s'autoriser des dettes techniques si on en est conscient par exemple :
 
 
 ---
-layout: end
+layout: two-cols-header
 class: sc_bg
 zoom: 2
 title: The end
